@@ -168,7 +168,7 @@ In the future, I plan to continue to use this paradigm for the secondary reading
 
 ## 2027 Example
 
-[Complete 2027 Plan](../2027/)
+[Complete 2027 Plan](../2027/) | [Google Calendar](https://calendar.google.com/calendar/embed?src=icc0d9ui7a4q1cnbnqv6maoljg%40group.calendar.google.com&ctz=America%2FNew_York)
 
 ### January 1 through March 28
 
