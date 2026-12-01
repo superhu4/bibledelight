@@ -168,10 +168,7 @@ In the future, I plan to continue to use this paradigm for the secondary reading
 
 ## 2027 Example
 
-<details>
-  <summary>Complete 2027 Plan</summary>
-  <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
-</details>
+[Complete 2027 Plan](../2027/)
 
 ### January 1 through March 28
 
