@@ -168,6 +168,11 @@ In the future, I plan to continue to use this paradigm for the secondary reading
 
 ## 2027 Example
 
+<details>
+  <summary>Complete 2027 Plan</summary>
+  <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
+</details>
+
 ### January 1 through March 28
 
 2026 will be Year A for the Gospels and thus begin with the Gospel of Matthew and be followed by Hebrews and James. We'll read Ephesians and Colossians (because I needed 10 readings) before entering Holy Week. 
