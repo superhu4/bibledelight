@@ -170,6 +170,8 @@ In the future, I plan to continue to use this paradigm for the secondary reading
 
 [Complete 2027 Plan](../2027/) | [Google Calendar](https://calendar.google.com/calendar/embed?src=icc0d9ui7a4q1cnbnqv6maoljg%40group.calendar.google.com&ctz=America%2FNew_York)
 
+This plan reads 36.4% of the Bible completely reading the following books: Exodus, 1 & 2 Samuel, Psalms, Proverbs, Matthew, Romans 1 Corinthians, Ephesians, Colossians, 2 Timothy, Titus, Philemon, Hebrews, and James. In addition, we read the following: Job (59.5%), Isaiah (40.9%; picking up where we left off in 2026), Luke (8.3%), Acts (17.9%), and Galatians (16.7%). 
+
 ### January 1 through March 28
 
 2026 will be Year A for the Gospels and thus begin with the Gospel of Matthew and be followed by Hebrews and James. We'll read Ephesians and Colossians (because I needed 10 readings) before entering Holy Week. 
