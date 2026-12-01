@@ -1,7 +1,7 @@
 ---
 title: "Our Church's Plan"
 date: 2023-03-06
-lastmod: 2025-07-17
+lastmod: 2026-12-01
 tags: [church, five days]
 draft: false
 
@@ -164,6 +164,39 @@ After we read through this, we re-read the Proverbs in October and November.
 We conclude the calendar year, but utilizing readings from the [ACNA Sunday lectionary](https://www.lectserve.com/html/sunday/2026-11-29). 
 
 In the future, I plan to continue to use this paradigm for the secondary readings.
+
+
+## 2027 Example
+
+### January 1 through March 28
+
+2026 will be Year A for the Gospels and thus begin with the Gospel of Matthew and be followed by Hebrews and James. We'll read Ephesians and Colossians (because I needed 10 readings) before entering Holy Week. 
+
+### Holy Week
+
+Holy Week follows the the final days of Jesus using *[The Final Days of Jesus: The Most Important Week of the Most Important Person Who Ever Lived](https://www.thegospelcoalition.org/course/final-days-jesus/#course-introduction)* by Andreas J. Köstenberger,‎ Justin Taylor, & Alexander Stewart. ([Chart](https://www.esv.org/resources/esv-global-study-bible/chart-40-04/))
+
+### March 29 through May 28
+
+Following the plan (above), we are reading Acts 1:1-5:42 and continuing with Romans and 1 Corinthians. This is followed by 2 Timothy, Titus, and Philemon to fill eight readings.
+
+### June
+
+Again following the plan (above), we read Job 1-25 in June.
+
+### July 1 through December 17
+
+We start Year B for the Old Testament with Exodus and continue with 1 & 2 Samuel, and Isaiah 40-66. (We read Isaiah 1-39 in 2026.)
+
+
+### Christmas Week
+
+The Christmas week readings come from the [American Bible Society 2027 reading plan](https://www.americanbible.org/wp-content/uploads/2026/09/DBRG-2027-EN-Panels-Final.pdf). The final week readings come from the [ACNA lectionary for December 26](https://www.lectserve.com/html/sunday/2027-12-26).
+
+
+### The Secondary Readings
+
+In 2026, the secondary readings were based on the five books of Psalms and divisions in Proverbs; however, his year the readings from Psalms and Proverbs are broken down into smaller sections so that they reader may meditate more on less text.
 
 
 [^1]: I got this idea from [Westminster Presbyterian Church's](https://www.solochristo.org)'s 4-year Bible reading plan from 2019 to 2022: "The New Testament features a Gospel, followed by the books most associated with that Gospel. So Matthew’s Gospel, written with a Jewish audience in mind, is followed by the most Hebraic books of the NT, Hebrews and James. Mark’s Gospel, written under Peter’s authority, is followed by Peter’s two letters and Jude. Luke travelled with Paul, so his Gospel precedes Paul’s letters, and finally, John’s writings are grouped together." A similar approach is taken by the [Ten Minute Bible Talks Reading Plan 2023](https://bibledelight.com/plans/ten-minute/).
