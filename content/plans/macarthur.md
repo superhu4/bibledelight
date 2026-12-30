@@ -1,6 +1,7 @@
 ---
 title: The John MacArthur Bible Reading Plan
 date: 2025-10-09
+lastmod: 2026-12-29
 tags: [one year, five days, new testament]
 keywords: 
 url:
@@ -12,6 +13,10 @@ draft: false
 ([source](https://redeemingproductivity.com/macarthur-bible-reading-plan/))
 
 {{< youtube uV2_RUAZhzU >}}
+
+### 2026 Update Video
+
+{{< YouTube MYHiIz55khg >}}
 
 ## Feature
 
