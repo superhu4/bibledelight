@@ -16,7 +16,7 @@ draft: false
 
 ### 2026 Update Video
 
-{{< YouTube MYHiIz55khg >}}
+{{< youtube MYHiIz55khg >}}
 
 ## Feature
 
